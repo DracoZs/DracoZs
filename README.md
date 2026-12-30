@@ -2,8 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg"><img src="art/header-light.svg" alt="Draco. C++, web and game mods." width="100%"></picture>
 
-Hi, I'm Draco, based in Spain.<br>
-I work mostly in C++, and in JavaScript when it's for the web.
+Working in C++, Java and others
 
 <a href="https://github.com/DracoZs?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="art/repos-dark.svg"><img src="art/repos-light.svg" alt="Repositories" height="38"></picture></a>
 <a href="https://www.youtube.com/@drazo7z"><picture><source media="(prefers-color-scheme: dark)" srcset="art/youtube-dark.svg"><img src="art/youtube-light.svg" alt="YouTube" height="38"></picture></a>

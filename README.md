@@ -1,34 +1,32 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-  <img src="assets/name-light.svg" alt="Draco. C++, web and game mods." width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Draco. C++, web and game mods." width="100%"></picture>
 
-Hi, I'm Draco, based in Spain. I work mostly in C++, and in JavaScript when it's for the web.
+Hi, I'm Draco, based in Spain.<br>
+I work mostly in C++, and in JavaScript when it's for the web.
 
-[Repositories](https://github.com/DracoZs?tab=repositories) · [YouTube](https://www.youtube.com/@drazo7z) · [Discord](https://discord.gg/DhajENR5vJ)
+<a href="https://github.com/DracoZs?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repos-dark.svg"><img src="assets/repos-light.svg" alt="Repositories" height="38"></picture></a>
+<a href="https://www.youtube.com/@drazo7z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/youtube-dark.svg"><img src="assets/youtube-light.svg" alt="YouTube" height="38"></picture></a>
+<a href="https://discord.gg/DhajENR5vJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/discord-dark.svg"><img src="assets/discord-light.svg" alt="Discord" height="38"></picture></a>
 
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" alt="" width="100%"></picture>
 
 ### What I use
 
-<img src="https://img.shields.io/badge/C%2B%2B-1F1C2E?style=flat-square&logo=cplusplus&logoColor=B3A6F7" alt="C++" height="26">
-<img src="https://img.shields.io/badge/CMake-1F1C2E?style=flat-square&logo=cmake&logoColor=B3A6F7" alt="CMake" height="26">
-<img src="https://img.shields.io/badge/JavaScript-1F1C2E?style=flat-square&logo=javascript&logoColor=B3A6F7" alt="JavaScript" height="26">
-<img src="https://img.shields.io/badge/Node.js-1F1C2E?style=flat-square&logo=nodedotjs&logoColor=B3A6F7" alt="Node.js" height="26">
-<img src="https://img.shields.io/badge/Three.js-1F1C2E?style=flat-square&logo=threedotjs&logoColor=B3A6F7" alt="Three.js" height="26">
-<img src="https://img.shields.io/badge/HTML-1F1C2E?style=flat-square&logo=html5&logoColor=B3A6F7" alt="HTML" height="26">
-<img src="https://img.shields.io/badge/CSS-1F1C2E?style=flat-square&logo=css&logoColor=B3A6F7" alt="CSS" height="26">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cpp-dark.svg"><img src="assets/cpp-light.svg" alt="C++" width="82"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cmake-dark.svg"><img src="assets/cmake-light.svg" alt="CMake" width="82"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/js-dark.svg"><img src="assets/js-light.svg" alt="JavaScript" width="82"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-dark.svg"><img src="assets/node-light.svg" alt="Node.js" width="82"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/three-dark.svg"><img src="assets/three-light.svg" alt="Three.js" width="82"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/html-dark.svg"><img src="assets/html-light.svg" alt="HTML" width="82"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/css-dark.svg"><img src="assets/css-light.svg" alt="CSS" width="82"></picture>
 
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" alt="" width="100%"></picture>
 
 ### Projects
 
-[ViceX](https://github.com/DracoZs/ViceX), a story mode trainer for GTA VI
+<a href="https://github.com/DracoZs/ViceX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vicex-dark.svg"><img src="assets/vicex-light.svg" alt="ViceX, a story mode trainer for GTA VI" width="420"></picture></a>
 
-<br>
-
-También hablo español.
+<sub>También hablo español.</sub>
 
 </div>

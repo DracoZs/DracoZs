@@ -13,13 +13,13 @@ I work mostly in C++, and in JavaScript when it's for the web.
 
 ### What I use
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cpp-dark.svg"><img src="assets/cpp-light.svg" alt="C++" width="82"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cmake-dark.svg"><img src="assets/cmake-light.svg" alt="CMake" width="82"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/js-dark.svg"><img src="assets/js-light.svg" alt="JavaScript" width="82"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-dark.svg"><img src="assets/node-light.svg" alt="Node.js" width="82"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/three-dark.svg"><img src="assets/three-light.svg" alt="Three.js" width="82"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/html-dark.svg"><img src="assets/html-light.svg" alt="HTML" width="82"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/css-dark.svg"><img src="assets/css-light.svg" alt="CSS" width="82"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cpp-dark.svg"><img src="assets/cpp-light.svg" alt="C++" width="76"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cmake-dark.svg"><img src="assets/cmake-light.svg" alt="CMake" width="76"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/js-dark.svg"><img src="assets/js-light.svg" alt="JavaScript" width="76"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-dark.svg"><img src="assets/node-light.svg" alt="Node.js" width="76"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/three-dark.svg"><img src="assets/three-light.svg" alt="Three.js" width="76"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/html-dark.svg"><img src="assets/html-light.svg" alt="HTML" width="76"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/css-dark.svg"><img src="assets/css-light.svg" alt="CSS" width="76"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/line-dark.svg"><img src="assets/line-light.svg" alt="" width="100%"></picture>
 
